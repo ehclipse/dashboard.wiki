@@ -3,6 +3,10 @@ The dashboard is a multi-purpose desktop app. It allows me to launch any frequen
 
 I created this app using `NodeJS`, `ElectronJS`, `ReactJS`, `ExpressJS`, and `MongoDB`.
 
+While working on this project, I gained a better understanding of `ElectronJS`, `ExpressJS` and `MongoDB`.
+
+I plan to continue to work on and improve this Dashboard in the future.
+
 <br/>
 
 <br/>
