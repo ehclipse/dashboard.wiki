@@ -1,3 +1,7 @@
 # Dashboard 
 
 ![image](https://user-images.githubusercontent.com/67803777/172026165-5b8096aa-4fd9-4280-8b28-a708623c6fc8.png)
+
+
+# Game Section
+![46553e002a4a30b7a94fa963ee73ec54](https://user-images.githubusercontent.com/67803777/172026307-90dbc545-112c-459a-9979-d1c554b7502d.gif)
