@@ -1,6 +1,8 @@
 # Dashboard Project Description
 The dashboard is a multi-purpose desktop app. It allows me to launch any frequently used desktop app in one click and includes a To-Do-List making it easy for me to keep track of what needs to be done. 
 
+I created this app using `ElectronJS`, `ReactJS`, `ExpressJS`, and `MongoDB`.
+
 <br/>
 
 <br/>
