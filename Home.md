@@ -1,3 +1,10 @@
+# Dashboard Project Description
+The dashboard is a multi-purpose desktop app. It allows me to launch any frequently used desktop app in one click and includes a To-Do-List making it easy for me to keep track of what needs to be done. 
+
+<br/>
+
+<br/>
+
 # Dashboard 
 
 ## Home
@@ -9,3 +16,7 @@
 
 ## To-Do-List
 ![fdb60f197e6c5ce210e2616dd965511e](https://user-images.githubusercontent.com/67803777/172026475-e61dfb2c-0aec-496d-ab36-ce36cecf02e3.gif)
+
+
+
+
